@@ -1,0 +1,44 @@
+{
+    "active_trades": [
+        {
+            "id": 1,
+            "ticker": "TATASTEEL.NS",
+            "buy_date": "2026-07-14 12:32",
+            "buy_price": 188.0,
+            "qty": 10,
+            "sl": 178.0,
+            "target": 203.0
+        },
+        {
+            "id": 2,
+            "ticker": "AFFLE.NS",
+            "buy_date": "2026-07-14 14:31",
+            "buy_price": 1536.0,
+            "qty": 18,
+            "sl": 1428.0,
+            "target": 1659.0
+        }
+    ],
+    "closed_trades": [
+        {
+            "ticker": "AFFLE.NS",
+            "buy_date": "2026-07-14 00:36",
+            "buy_price": 1539.0,
+            "qty": 9,
+            "sell_date": "2026-07-14 12:13",
+            "sell_price": 1650.0,
+            "pnl": 999.0,
+            "pnl_pct": 7.212475633528265
+        },
+        {
+            "ticker": "AFFLE.NS",
+            "buy_date": "2026-07-14 00:36",
+            "buy_price": 1539.0,
+            "qty": 9,
+            "sell_date": "2026-07-14 12:13",
+            "sell_price": 1500.0,
+            "pnl": -351.0,
+            "pnl_pct": -2.53411306042885
+        }
+    ]
+}
